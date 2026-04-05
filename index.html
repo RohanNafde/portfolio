@@ -20,6 +20,47 @@
   <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
 
   <link href="assets/css/style.css" rel="stylesheet">
+  
+  <style>
+    /* Merged Home & About Layout Fixes */
+    #header {
+      align-items: flex-start !important; 
+      padding-top: 12vh;
+      padding-bottom: 8vh;
+    }
+    #header.header-top {
+      align-items: center !important; 
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+    #header.header-top #about-home {
+      display: none; 
+    }
+    @media (max-width: 992px) {
+      #header { padding-top: 8vh; }
+    }
+    
+    /* Protect Section Title styles inside the header */
+    #header .section-title h2 {
+      font-size: 14px !important;
+      font-weight: 500 !important;
+      padding: 0 !important;
+      line-height: 1px !important;
+      margin: 0 0 20px 0 !important;
+      letter-spacing: 2px !important;
+      text-transform: uppercase !important;
+      color: #dee2e6 !important;
+      font-family: "Poppins", sans-serif !important;
+    }
+    #header .section-title h2::after {
+      content: "";
+      width: 120px;
+      height: 1px;
+      display: inline-block;
+      background: #dee2e6;
+      margin: 4px 10px;
+    }
+  </style>
 </head>
 
 <body>
@@ -31,8 +72,8 @@
       <nav class="nav-menu d-none d-lg-block">
         <ul>
           <li class="active"><a href="#header"> <span>Home</span></a></li>
-          <li><a href="#about"><span>About</span></a></li>
           <li><a href="#education"> <span>Education</span></a></li>
+          <li><a href="#experience"> <span>Experience</span></a></li>
           <li><a href="#portfolio"> <span>Projects</span></a></li>
           <li><a href="#skills"> <span>Skills</span></a></li>
           <li><a href="#resume"> <span>Resume</span></a></li>
@@ -44,92 +85,83 @@
           <a href="https://github.com/RohanNafde" target="_blank" class="github"><i class="bx bxl-github"></i></a>
           <a href="mailto:rohannafde212@gmail.com" target="_blank" class="google"><i class="bx bxl-google"></i></a>
       </div>
-    </div>
-  </header>
-  
-  <section id="about" class="about">
-    <div class="about-me container">
-      <div class="section-title">
-        <h2>About</h2>
-      </div>
 
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/profile.jpeg" class="img-fluid" alt="Profile Picture">
+      <div id="about-home" class="mt-5" style="text-align: left; width: 100%;">
+        
+        <div class="about-me pt-4">
+          <div class="section-title">
+            <h2>About</h2>
+          </div>
+          <div class="row">
+            <div class="col-lg-3" data-aos="fade-right">
+              <img src="assets/img/profile.jpeg" class="img-fluid" alt="Profile Picture" style="border-radius: 8px; border: 2px solid rgba(255,255,255,0.1);">
+            </div>
+            <div class="col-lg-9 pt-4 pt-lg-0 content" data-aos="fade-left">
+              <p style="font-size: 16px; line-height: 1.8;">
+                I am a Master's student at UC San Diego specializing in Electronic Circuits and Systems. With a strong foundation established during my B.Tech at IIT Bombay, my work spans the full spectrum of hardware engineering. I am deeply interested in developing high-performance computing solutions, ranging from architecting dual-core machine learning accelerators for Transformer models to designing reconfigurable systolic arrays for Quantized Neural Networks. Whether working in RTL design, full-custom analog CMOS, or near-memory architecture, I am driven to optimize hardware performance, power, and area (PPA) for next-generation applications.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <p>
-            I am a Master's student at UC San Diego specializing in Electronic Circuits and Systems. With a strong foundation established during my B.Tech at IIT Bombay, my work spans the full spectrum of hardware engineering. I am deeply interested in developing high-performance computing solutions, ranging from architecting dual-core machine learning accelerators for Transformer models to designing reconfigurable systolic arrays for Quantized Neural Networks. Whether working in RTL design, full-custom analog CMOS, or near-memory architecture, I am driven to optimize hardware performance, power, and area (PPA) for next-generation applications.
-          </p>
+        
+        <div class="interests pt-5">
+          <div class="section-title">
+            <h2>Interests</h2>
+          </div>
+          <div class="row">
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-cpu-line" style="color: #ffbb2c; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">Digital VLSI Design</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-database-2-line" style="color: #5578ff; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">ML Hardware Accelerators</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-pulse-line" style="color: #e80368; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">Analog IC Design</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-stack-line" style="color: #1c7d32; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">Processor Architecture</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-circuitry-line" style="color: #28a745; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">FPGA Prototyping</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-tools-line" style="color: #f1081f; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">ASIC Synthesis & PnR</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-memory-fill" style="color: #47aeff; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">Near-Memory Computing</h3>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+              <div class="icon-box" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 20px;">
+                <i class="ri-sensor-line" style="color: #ffc107; font-size: 24px; margin-right: 15px;"></i>
+                <h3 style="font-size: 15px; margin: 0; font-weight: 600; color: #fff;">Embedded Systems</h3>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-    
-    <div class="interests container">
-      <div class="section-title">
-        <h2>Interests</h2>
       </div>
-      <div class="row">
-        
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="ri-cpu-line" style="color: #ffbb2c;"></i>
-            <h3>Digital VLSI Design</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-database-2-line" style="color: #5578ff;"></i>
-            <h3>ML Hardware Accelerators</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-pulse-line" style="color: #e80368;"></i>
-            <h3>Analog IC Design</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-          <div class="icon-box">
-            <i class="ri-stack-line" style="color: #1c7d32;"></i>
-            <h3>Processor Architecture</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-circuitry-line" style="color: #28a745;"></i>
-            <h3>FPGA Prototyping</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-tools-line" style="color: #f1081f;"></i>
-            <h3>ASIC Synthesis & PnR</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-memory-fill" style="color: #47aeff;"></i>
-            <h3>Near-Memory Computing</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-sensor-line" style="color: #ffc107;"></i>
-            <h3>Embedded Systems</h3>
-          </div>
-        </div>
-        
-      </div>
-    </div>
-  </section>
+  </header>
   
   <section id="education" class="services">
     <div class="container" style="max-width: 1300px;">
@@ -172,69 +204,127 @@
       </div>
     </div>
   </section>
-  
-  <section id="portfolio" class="portfolio">
+  <section id="experience" class="services">
     <div class="container">
       <div class="section-title">
-        <h2>Projects & Research</h2>
+        <h2>Experience</h2>
       </div>
-
-      <div class="row portfolio-container">
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/analog_ic.jpg" class="img-fluid" alt="Analog IC Design">
-            <div class="portfolio-info">
-              <h4>Analog IC Design</h4>
-              <p>Highly Optimized Power Architecture</p>
-              <div class="portfolio-links">
-                <a href="#" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Designed an analog integrated circuit that stood as a top contender for the most optimized power performance in the cohort."><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
+      <div class="row">
+        
+        <div class="col-lg-12 mt-4" data-aos="fade-up">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Performance Analysis and Visualization</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Embedded Software Intern | Texas Instruments India Pvt. Ltd.</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Summer 2024</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Conducted a comprehensive runtime performance analysis of deep learning models on TI Jacinto 7 family devices.</li>
+              <li style="margin-bottom: 8px;">Enhanced the Performance Visualization Tool to improve the comparison and debugging of the runtimes.</li>
+            </ul>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/ml_algo.jpg" class="img-fluid" alt="PSA Algorithm">
-            <div class="portfolio-info">
-              <h4>PSA Algorithm Modification</h4>
-              <p>Machine Learning Optimization</p>
-              <div class="portfolio-links">
-                <a href="#" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Developed and tested a novel modification for the PSA algorithm. Successfully benchmarked the modifications on standard datasets and models used in primary research literature."><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
+        <div class="col-lg-12 mt-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Human Machine Interface (HMI) Device Programming</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Embedded Systems Designer | Yantralaya Electronics Pvt. Ltd.</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Summer 2023</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Developed an intuitive and visually engaging 10" display interface showcasing live train dashboard parameters.</li>
+              <li style="margin-bottom: 8px;">Programmed a Human-Machine Interface (HMI) operated via UART, tailored for 3-wheeler electric vehicle.</li>
+              <li style="margin-bottom: 8px;">Integrated real-time data aggregation from the Battery Management System (BMS) and motor controller into the HMI.</li>
+            </ul>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/research.jpg" class="img-fluid" alt="PTEU Research">
-            <div class="portfolio-info">
-              <h4>PTEU Research</h4>
-              <p>Academic Research Initiative</p>
-              <div class="portfolio-links">
-                <a href="#" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Conducted dedicated research on PTEU, contributing to broader engineering applications and demonstrating exceptional analytical abilities."><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/rtl.jpg" class="img-fluid" alt="RTL Design">
-            <div class="portfolio-info">
-              <h4>Digital Logic Implementations</h4>
-              <p>Synchronizers & Asynchronous FIFOs</p>
-              <div class="portfolio-links">
-                <a href="#" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Extensive work with fundamental digital logic designs, including the implementation of robust synchronizers and asynchronous FIFOs for reliable data transfer across clock domains."><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
-  
+  <section id="portfolio" class="services">
+    <div class="container">
+
+      <h3 style="color:#fff; margin-top: 20px; margin-bottom: 15px; font-family: 'Raleway', sans-serif; font-weight: 600;">Research Experience</h3>
+      <div class="row mb-5">
+        <div class="col-lg-12 mt-4" data-aos="fade-up">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">RTL Design: Sparse-Aware Heterogeneous Near-Memory Accelerator</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Research Project: SEElab | Guide: Prof. Tajana Rosing</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Fall 2025</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Architected a Progressive Token Elimination Unit (PTEU) within the logic die of a Monolithic 3D DRAM chiplet.</li>
+              <li style="margin-bottom: 8px;">Engineered a dynamic KV-cache tiering policy to prune redundant DRAM read minimize cross-chiplet usage.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="color:#fff; margin-top: 20px; margin-bottom: 15px; font-family: 'Raleway', sans-serif; font-weight: 600;">Key Course Projects</h3>
+      <div class="row">
+        
+        <div class="col-lg-12 mt-4" data-aos="fade-up">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Dual-Core Machine Learning Accelerator for Transformer Attention Mechanisms</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Course Project: VLSI Integrated Circuits and Systems Design | Guide: Prof. Mingu Kang</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Winter 2026</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Designed a dual-core hardware accelerator using Verilog optimized for computing the attention mechanisms.</li>
+              <li style="margin-bottom: 8px;">Executed the full digital design flow including RTL design, Synthesis using Synopsis DC, and PnR using Innovus.</li>
+              <li style="margin-bottom: 8px;">Validated hardware functionality and performance through gate-level simulations and PPA analysis using VCD files.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-12 mt-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Two Stage Amplifier Design</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Course Project: Analog IC Design | Guide: Prof. Drew Hall</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Fall 2025</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Developed a 180nm CMOS folded cascode amplifier with Miller Compensation for driving a capacitive load.</li>
+              <li style="margin-bottom: 8px;">Optimized amplifier design to deliver high DC gain, wide frequency response, robust phase margin and minimal power.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-12 mt-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">2D Systolic Array Accelerator for Quantized Neural Networks</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Course Project: VLSI Implementation for ML | Guide: Prof. Mingu Kang</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Fall 2025</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Designed a 2D 8x8 reconfigurable systolic array accelerator in Verilog for 4-bit quantized VGGNet convolution layers.</li>
+              <li style="margin-bottom: 8px;">Mapped the complex core design onto a FPGA, successfully performing full synthesis, placement and routing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-12 mt-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Electronic Violin Design and Implementation</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Course Project: Electronic Design Laboratory | Guide: Prof. Siddharth Tallur</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Spring 2024</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Led a team of four in designing and developing an innovative electronic violin with unique tonal capabilities.</li>
+              <li style="margin-bottom: 8px;">Integrated various electronic components on a self-designed, fabricated PCB to achieve a wide range of frequencies.</li>
+              <li style="margin-bottom: 8px;">Created an input circuit to detect placement of bow on the strings, utilising the ADC of the TI MSP430 board.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-12 mt-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="icon-box" style="padding: 30px; height: 100%;">
+            <h4 style="text-align:left; color:#12d640">Superscalar and Pipelined Architecture Processors</h4>
+            <p style="text-align:left;color:#fff;padding: 5px 0 0 0; margin-bottom: 5px;"><em>Course Project: Microprocessors and Processor Design | Guide: Prof. Virendra Singh</em></p>
+            <h5 style="text-align:left; font-size: 14px; color: #aaa; margin-bottom: 15px;">Spring 2023 - Fall 2023</h5>
+            <ul style="text-align:left;color:#fff; font-size: 15px; padding-left: 20px;">
+              <li style="margin-bottom: 8px;">Designed a 16-bit 2-way fetch superscalar processor with out-of-order execution and implemented it in VHDL.</li>
+              <li style="margin-bottom: 8px;">Designed a six stage 16-bit RISC Pipelined processor using VHDL, capable of implementing 26 instructions.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
   <section id="skills" class="services">
     <div class="container">
       <div class="section-title">
