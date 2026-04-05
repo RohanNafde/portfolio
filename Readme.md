@@ -1,77 +1,48 @@
-# Personal Portfolio 🔥
-> https://rajaprerak.github.io/
+# Personal Portfolio Website
 
-:star: Star me on GitHub — it helps!
+A responsive, single-page personal portfolio website designed to showcase my academic background, research experience, and key projects in Electronic Circuits and Systems, VLSI Design, and ML Hardware Accelerators.
 
-[![Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)](https://github.com/rajaprerak/rajaprerak.github.io/commits/master)
-[![Website shields.io](https://img.shields.io/badge/website-up-yellow)](http://rajaprerak.github.io/)
-[![Ask Me Anything !](https://img.shields.io/badge/ask%20me-linkedin-1abc9c.svg)](https://www.linkedin.com/in/rajaprerak/)
-[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
+## 🚀 Overview
 
-### Website Preview
-#### Home Page
-<img src="website_images/HomePage.gif" width="900">
+This portfolio serves as a central hub for my professional identity. It highlights my M.S. coursework at UC San Diego, my B.Tech foundation from IIT Bombay, and my hands-on experience in RTL design, full-custom analog CMOS, and embedded systems. 
 
+The site features a modern dark theme, smooth scrolling navigation, and interactive elements to effectively present my skills, experience, and downloadable resume.
 
-#### About Page
-<img src="website_images/AboutPage.png" width="900">
+## ✨ Features
 
+* **Single-Page Application (SPA) Feel:** Smooth, animated scrolling and dynamic section loading without page refreshes.
+* **Responsive Design:** Fully mobile-friendly layout built on the Bootstrap framework.
+* **Interactive Hero Section:** Features a dynamic typing animation to cycle through professional roles.
+* **Categorized Project Portfolio:** A grid layout with Isotope filtering to easily sort through Research Experience and Key Course Projects.
+* **Visual Skill Badges:** Clean, uniform badges combining Devicon SVGs and text to showcase programming languages and EDA software proficiencies.
+* **Embedded Resume:** An integrated PDF viewer that allows visitors to read my resume directly on the page, complete with a direct download button.
 
-#### Projects Page
-<img src="website_images/ProjectPage.png" width="900">
-  
+## 🛠️ Technologies Used
 
+* **Frontend:** HTML5, CSS3
+* **Scripting:** JavaScript, jQuery
+* **Framework:** Bootstrap 4
+* **Libraries & Plugins:**
+  * [Typed.js](https://mattboldt.com/demos/typed-js/) - Typing animation in the header.
+  * [Isotope](https://isotope.metafizzy.co/) - Filtering and sorting for the projects grid.
+  * [Venobox](https://veno.es/venobox/) - Lightbox plugin for project detail popups.
+  * [Owl Carousel](https://owlcarousel2.github.io/OwlCarousel2/) - For any slider elements.
+  * [Waypoints](http://imakewebthings.com/waypoints/) - Triggering animations on scroll.
+* **Icons:** Boxicons, Remixicon, Icofont, and [Devicon](https://devicon.dev/) (for tech stack logos).
 
-:star: Star me on GitHub — it helps!
+## 📁 Directory Structure
 
-## Features 📋
-⚡️ Fully Responsive\
-⚡️ Valid HTML5 & CSS3\
-⚡️ Typing animation using `Typed.js`\
-⚡️ Easy to modify
-
-## Installation & Deployment 📦
-- Clone the repository and modify the content of <b>index.html</b> 
-- Add or remove images from `assets/img/` directory as per your requirement.
-- Update the info of `projects` folder according to your need
-- Use [Github Pages](https://create-react-app.dev/docs/deployment/#github-pages) to create your own website.
-- To deploy your website, first you need to create github repository with name `<your-github-username>.github.io` and push the generated code to the `master` branch.
-
-## Sections 📚
-✔️ About\
-✔️ Interests\
-✔️ Education\
-✔️ Online Certification\
-✔️ Experience\
-✔️ Projects \
-✔️ Skills \
-✔️ Resume\
-✔️ Contact Info
-
-
-
-## Tools Used 🛠️
-* <b>GitHub Pages</b> - To host my static website (HTML, CSS, JS).
-
-## Contributing 💡
-#### Step 1
-
-- **Option 1**
-    - 🍴 Fork this repo!
-
-- **Option 2**
-    - 👯 Clone this repo to your local machine.
-
-
-#### Step 2
-
-- **Build your code** 🔨🔨🔨
-
-#### Step 3
-
-- 🔃 Create a new pull request.
-
-## License
-[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
-
-- **[MIT license](http://opensource.org/licenses/mit-license.php)**
+```text
+├── index.html                  # Main HTML file containing all sections
+├── README.md                   # Project documentation
+└── assets/
+    ├── css/
+    │   └── style.css           # Main stylesheet including custom overrides
+    ├── js/
+    │   └── main.js             # Main JavaScript file for interactivity
+    ├── img/                    # Directory for profile pictures and project thumbnails
+    │   ├── education/          # University logos (UCSD, IITB)
+    │   └── project/            # Project thumbnail images
+    ├── resume/
+    │   └── Rohan_Nafde_Resume.pdf # Downloadable/embedded resume file
+    └── vendor/                 # Third-party CSS/JS libraries (Bootstrap, jQuery, etc.)
