@@ -1096,3 +1096,42 @@ section .container {
     transform: translateX(-50%);
   }
 }
+
+/*--------------------------------------------------------------
+# Custom Additions for Rohan's Portfolio
+--------------------------------------------------------------*/
+.skill-item {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  margin: 6px;
+  height: 42px; 
+  background: rgba(255, 255, 255, 0.1); /* Dark theme integration */
+  color: #fff; /* White text for visibility */
+  border-radius: 4px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle dark border */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: all 0.3s ease-in-out;
+  vertical-align: middle; 
+}
+.skill-item:hover {
+  transform: scale(1.05);
+  background: #1c7d32; /* Hover green matching the theme */
+  border-color: #1c7d32;
+}
+.skill-icon {
+  height: 20px;
+  width: 20px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+.edu-logo-placeholder {
+  max-height: 80px; 
+  margin-bottom: 20px; 
+  background: #fff; 
+  padding: 5px; 
+  border-radius: 4px;
+}
